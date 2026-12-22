@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="compatibility_check">فحص التوافق</string>
+    <string name="open_sim_toolkit">فتح أداة SIM Toolkit</string>
+
+    <!-- Toast -->
+    <string name="toast_ara_m_copied">تم نسخ بصمة ARA-M SHA-1 إلى الحافظة</string>
+    <string name="toast_prompt_to_enable_sim_toolkit">يرجى تمكين تطبيق \"%s\" الخاص بك</string>
+
+    <!-- Compatibility Check Descriptions -->
+    <string name="compatibility_check_system_features">ميزات النظام</string>
+    <string name="compatibility_check_system_features_desc">ما إذا كان جهازك يمتلك جميع الميزات المطلوبة لإدارة بطاقات eUICC القابلة للإزالة، مثل ميزات الاتصال الأساسية ودعم OMAPI.</string>
+    <string name="compatibility_check_system_features_no_telephony">لا يحتوي جهازك على ميزات الاتصال الهاتفي.</string>
+    <string name="compatibility_check_system_features_no_omapi">لا يصرّح جهازك / نظامك بدعم تقنية OMAPI. قد يرجع ذلك إلى نقص الدعم من العتاد، أو ببساطة بسبب نقص علامة برمجية. راجع الفحصين التاليين لتحديد ما إذا كانت تقنية OMAPI مدعومة فعليًا أم لا.</string>
+    <string name="compatibility_check_omapi_connectivity">اتصال OMAPI</string>
+    <string name="compatibility_check_omapi_connectivity_desc">هل يسمح جهازك بالوصول إلى العناصر الآمنة (Secure Elements) على بطاقات SIM عبر OMAPI؟</string>
+    <string name="compatibility_check_omapi_connectivity_fail">تعذر اكتشاف قارئات العناصر الآمنة لبطاقات SIM عبر OMAPI. إذا لم تكن قد أدخلت بطاقة SIM في هذا الجهاز، فحاول إدخال بطاقة وأعد هذا الفحص.</string>
+    <string name="compatibility_check_omapi_connectivity_partial_success_sim_number">تم اكتشاف الوصول إلى العنصر الآمن بنجاح، ولكن لمنافذ SIM التالية فقط: &lt;b&gt;SIM%s&lt;/b&gt;.</string>
+    <string name="compatibility_check_isdr_channel">الوصول إلى قناة ISD-R</string>
+    <string name="compatibility_check_isdr_channel_desc">هل يدعم جهازك فتح قناة ISD-R (الإدارة) لشرائح eSIM عبر OMAPI؟</string>
+    <string name="compatibility_check_isdr_channel_desc_unknown">لا يمكن تحديد ما إذا كان الوصول إلى ISD-R عبر OMAPI مدعومًا. يُنصح بإعادة المحاولة مع إدخال بطاقات SIM (أي بطاقة SIM ستفي بالغرض) إذا لم تكن مدرجة بالفعل.</string>
+    <string name="compatibility_check_isdr_channel_desc_partial_fail">الوصول عبر OMAPI إلى ISD-R متاح فقط في منافذ SIM التالية: &lt;b&gt;SIM%s&lt;/b&gt;.</string>
+    <string name="compatibility_check_known_broken">غير مدرج في قائمة الأجهزة ذات الأعطال المعروفة</string>
+    <string name="compatibility_check_known_broken_desc">التأكد من عدم وجود أخطاء برمجية معروفة في جهازك مرتبطة بشرائح eSIM القابلة للإزالة.</string>
+    <string name="compatibility_check_known_broken_fail">عذرًا، من المعروف أن جهازك يعاني من أخطاء برمجية عند الوصول إلى شرائح eSIM القابلة للإزالة. هذا لا يعني بالضرورة أنه لن يعمل إطلاقًا، ولكن سيتعين عليك المتابعة بحذر.</string>
+    <string name="compatibility_check_usb">دعم قارئ بطاقات USB</string>
+    <string name="compatibility_check_usb_desc">هل يدعم جهازك إدارة شرائح eSIM عبر قارئات بطاقات USB؟</string>
+    <string name="compatibility_check_usb_ok">يمكنك إدارة شرائح eSIM عبر قارئات USB CCID القياسية على هذا الجهاز (حتى لو فشلت أي عناصر فحص أخرى هنا). أدخل قارئ البطاقات ثم افتح هذا التطبيق لإدارة شرائح eSIM بهذه الطريقة.</string>
+    <string name="compatibility_check_usb_fail">لا يدعم جهازك العمل كمضيف USB (USB Host).</string>
+    <string name="compatibility_check_verdict">النتيجة النهائية (بدون USB)</string>
+    <string name="compatibility_check_verdict_desc">بناءً على جميع الفحوصات السابقة، ما مدى احتمالية توافق جهازك مع إدارة شرائح eSIM القابلة للإزالة المدرجة فيه؟</string>
+    <string name="compatibility_check_verdict_ok">من المرجح أنك تستطيع استخدام وإدارة شرائح eSIM القابلة للإزالة المدرجة في هذا الجهاز.</string>
+    <string name="compatibility_check_verdict_known_broken">من المعروف أن جهازك يعاني من مشاكل برمجية عند الوصول إلى شرائح eSIM القابلة للإزالة المدرجة فيه.\n%s</string>
+    <string name="compatibility_check_verdict_unknown_likely_ok">لا يمكننا تحديد ما إذا كان يمكن إدارة شرائح eSIM القابلة للإزالة المدرجة على جهازك. ومع ذلك، يصرّح جهازك بدعم OMAPI، لذا من المرجح بنسبة أكبر أن يعمل.\n%s</string>
+    <string name="compatibility_check_verdict_unknown_likely_fail">لا يمكننا تحديد ما إذا كان يمكن إدارة شرائح eSIM القابلة للإزالة المدرجة على جهازك. وبما أن جهازك لا يصرّح بدعم OMAPI، فمن المرجح أن إدارة شرائح eSIM القابلة للإزالة غير مدعومة على هذا الجهاز.\n%s</string>
+    <string name="compatibility_check_verdict_unknown">لا يمكننا تحديد ما إذا كان يمكن إدارة شرائح eSIM القابلة للإزالة المدرجة على جهازك.\n%s</string>
+    <string name="compatibility_check_verdict_fail_shared">ومع ذلك، ستظل شريحة eSIM القابلة للإزالة التي تم تحميل ملف eSIM عليها مسبقًا تعمل؛ كما يمكنك على الأرجح استخدام قارئ بطاقات USB متصل بهذا الجهاز لإدارة الشرائح، حتى لو لم تتمكن من إدارة شريحة مدرجة داخل جهازك.</string>
+</resources>
