@@ -15,7 +15,8 @@ jobs:
 
       - name: Fix moved submodule URL and init submodules
         run: |
-          git submodule set-url libs/lpac-jni/src/main/jni/lpac https://github.com
+          LPAC_REPO="estkme-group/lpac.git"
+          git submodule set-url libs/lpac-jni/src/main/jni/lpac "https://github.com"
           git submodule update --init --recursive
 
       - name: Set up JDK 17
@@ -28,7 +29,9 @@ jobs:
         uses: android-actions/setup-android@v3
 
       - name: Download keystore
-        run: wget -O app-unpriv/keystore.jks https://github.com
+        run: |
+          KEY_PATH="9esim/9eSIMCommunityKey/raw/refs/heads/main/9eSIMCommunityKey.jks"
+          wget -O app-unpriv/keystore.jks "https://github.com"
 
       - name: Build Release APK (Unprivileged / EasyEUICC only)
         run: ./gradlew --no-daemon :app-unpriv:assembleRelease
@@ -38,4 +41,3 @@ jobs:
         with:
           name: app-unpriv-release
           path: app-unpriv/build/outputs/apk/release/*.apk
-   
