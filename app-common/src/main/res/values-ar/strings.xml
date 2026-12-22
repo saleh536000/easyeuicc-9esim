@@ -134,3 +134,61 @@
     <string name="euicc_info_pp_version">إصدار الملف المحمي</string>
     <string name="euicc_info_free_nvram">مساحة NVRAM المتاحة (تخزين شرائح eSIM)</string>
     <string name="euicc_info_ci_type">جهة إصدار الشهادة (CI)</string>
+    <string name="euicc_info_ci_gsma_live">شهادة GSMA الحية</string>
+    <string name="euicc_info_ci_gsma_test">شهادة GSMA التجريبية</string>
+    <string name="euicc_info_ci_unknown">جهة إصدار شهادة eSIM غير معروفة</string>
+
+    <string name="euicc_memory_reset">مسح بطاقة eUICC</string>
+    <string name="euicc_memory_reset_title">مسح بطاقة eUICC</string>
+    <string name="euicc_memory_reset_message">يرجى التأكيد لحذف جميع الشرائح الموجودة على هذه البطاقة مع العلم أن هذه العملية لا يمكن التراجع عنها.\n\nرقم EID: %1$s\n\n%2$s</string>
+    <string name="euicc_memory_reset_hint_text">اكتب \'%s\' هنا للتأكيد</string>
+    <string name="euicc_memory_reset_confirm_text">أؤكد رغبتي في مسح البطاقة التي ينتهي رقم EID الخاص بها بـ %s وأدرك أن هذا الإجراء لا رجعة فيه</string>
+    <string name="euicc_memory_reset_invoke_button">مسح</string>
+
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+
+    <string name="logs_save">حفظ</string>
+    <string name="logs_filename_template">السجلات في %s</string>
+
+    <string name="developer_options_steps">تبقى لك %d خطوات لتصبح مطورًا.</string>
+    <string name="developer_options_enabled">لقد أصبحت مطورًا الآن!</string>
+
+    <string name="reset">إعادة تعيين</string>
+
+    <string name="isdr_aid_list">قائمة معرفات ISD-R AID</string>
+    <string name="isdr_aid_list_saved">تم حفظ قائمة ISD-R AID المخصصة.</string>
+
+    <string name="pref_settings">الإعدادات</string>
+    <string name="pref_notifications">الإشعارات</string>
+    <string name="pref_notifications_desc">ترسل عمليات شرائح eSIM إشعارات إلى شركة الاتصالات. اضبط هذا السلوك بدقة حسب الحاجة هنا.</string>
+    <string name="pref_notifications_download">التنزيلات</string>
+    <string name="pref_notifications_download_desc">إرسال إشعارات عند <i>تنزيل</i> الشرائح</string>
+    <string name="pref_notifications_delete">الحذف</string>
+    <string name="pref_notifications_delete_desc">إرسال إشعارات عند <i>حذف</i> الشرائح</string>
+    <string name="pref_notifications_switch">التبديل</string>
+    <string name="pref_notifications_switch_desc">إرسال إشعارات عند <i>تبديل</i> الشرائح\nلاحظ أن هذا النوع من الإشعارات غير موثوق.</string>
+    <string name="pref_advanced">خيارات متقدمة</string>
+    <string name="pref_advanced_disable_safeguard_removable_esim">السماح بتعطيل / حذف الشريحة النشطة</string>
+    <string name="pref_advanced_disable_safeguard_removable_esim_desc">بشكل افتراضي، يمنعك هذا التطبيق من تعطيل الشريحة النشطة على بطاقة eSIM قابلة للإزالة مدرجة في الجهاز، لأن القيام بذلك قد يجعلها <i>أحيانًا</i> غير قابلة للوصول.\nحدد هذا المربع <i>لإزالة</i> هذه الحماية.</string>
+    <string name="pref_advanced_verbose_logging">التسجيل المفصّل</string>
+    <string name="pref_advanced_verbose_logging_desc">تمكين السجلات المفصلة، والتي قد تحتوي على معلومات حساسة. شارك سجلاتك فقط مع شخص تثق به بعد تفعيل هذا الخيار.</string>
+    <string name="pref_advanced_language">اللغة</string>
+    <string name="pref_advanced_language_desc">اختر لغة التطبيق</string>
+    <string name="pref_advanced_logs">السجلات</string>
+    <string name="pref_advanced_logs_desc">عرض سجلات التصحيح الأخيرة للتطبيق</string>
+    <string name="pref_developer">خيارات المطور</string>
+    <string name="pref_developer_refresh_after_switch">إرسال أمر التحديث إلى المودم</string>
+    <string name="pref_developer_refresh_after_switch_desc">ما إذا كان سيتم إرسال أمر تحديث إلى المودم بعد تبديل الشرائح. حاول تعطيل هذا الخيار إذا واجهت أعطالًا.</string>
+    <string name="pref_developer_unfiltered_profile_list">إظهار قائمة الشرائح غير المصفاة</string>
+    <string name="pref_developer_unfiltered_profile_list_desc">تضمين الشرائح غير الإنتاجية في القائمة</string>
+    <string name="pref_developer_ignore_tls_certificate">تجاهل شهادة TLS لخادم SM-DP+</string>
+    <string name="pref_developer_ignore_tls_certificate_desc">قبول أي شهادة TLS يستخدمها خادم RSP</string>
+    <string name="pref_developer_euicc_memory_reset">السماح بمسح بطاقة eUICC</string>
+    <string name="pref_developer_euicc_memory_reset_desc">هذه عملية خطيرة ومخفية بشكل افتراضي. كبديل، يمكنك حذف جميع الشرائح يدويًا.</string>
+    <string name="pref_developer_isdr_aid_list">تخصيص قائمة ISD-R AID</string>
+    <string name="pref_developer_isdr_aid_list_desc">قد تستخدم بعض العلامات التجارية لبطاقات eUICC القابلة للإزالة معرف ISD-R AID غير قياسي خاصًا بها، مما يجعلها غير قابلة للوصول لتطبيقات الطرف الثالث. يمكننا محاولة استخدام المعرفات غير القياسية المضافة في هذه القائمة، ولكن لا يوجد ضمان بأنها ستعمل.</string>
+    <string name="pref_info">معلومات</string>
+    <string name="pref_info_app_version">إصدار التطبيق</string>
+    <string name="pref_info_source_code">الكود المصدري</string>
+</resources>
